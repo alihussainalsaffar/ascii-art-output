@@ -10,6 +10,8 @@ func DrawStr(s string, o string) string {
 	arr := []string{}
 	if len(os.Args) == 3 && os.Args[2] == "thinkertoy" {
 		arr = strings.Split(o, "\r\n\r\n")
+	} else if len(os.Args) == 4 && os.Args[3] == "thinkertoy" {
+		arr = strings.Split(o, "\r\n\r\n")
 	} else {
 		arr = strings.Split(o, "\n\n")
 	}
@@ -53,6 +55,8 @@ func DrawStr(s string, o string) string {
 			for _, letter := range letters {
 				line := []string{}
 				if len(os.Args) == 3 && os.Args[2] == "thinkertoy" {
+					line = strings.Split(letter, "\r\n")
+				} else if len(os.Args) == 4 && os.Args[3] == "thinkertoy" {
 					line = strings.Split(letter, "\r\n")
 				} else {
 					line = strings.Split(letter, "\n")

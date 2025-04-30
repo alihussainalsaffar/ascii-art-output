@@ -102,6 +102,6 @@ func main() {
 		output := []byte(asciiart.DrawStr(args[1], artS))
 		os.WriteFile(option, output, 0777)
 	} else {
-		fmt.Println(asciiart.DrawStr(args[0], artS))
+		fmt.Print(asciiart.DrawStr(args[0], artS))
 	}
 }
