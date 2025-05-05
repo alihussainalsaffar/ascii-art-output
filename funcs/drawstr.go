@@ -29,12 +29,9 @@ func DrawStr(s string, o string) string {
 	temp := 0
 	for _, word := range lines {
 		if word == "" {
-			if len(lines) == 1 {
-				break
-			}
-			// Stop processing if input has exactly two empty lines to avoid extra newlines
+			// Stop processing if input has exactly the number of empty lines as the length of 'lines' to avoid extra newline
 			temp++
-			if len(lines) == 2 && temp == 2 {
+			if temp == len(lines) {
 				break
 			}
 			// Add a blank line for each empty line
